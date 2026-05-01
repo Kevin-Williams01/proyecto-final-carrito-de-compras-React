@@ -1,0 +1,12 @@
+.cart-nav-item{
+    display: none;
+}
+
+@media (max-width: 991px) {
+    .cart-icon {
+        display: none;
+    }
+    .cart-nav-item{
+        display: block;
+    }
+}
